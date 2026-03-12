@@ -1,21 +1,16 @@
 import { useState } from "react";
 import ProductModal from "../components/PopUpModal/PopUpModal";
 
-export default function Shop({
-  newArrivals,
-  trending,
-  featured,
-  categories
-}) {
+export default function Shop({newArrivals, trending,featured, categories}) {
 
   const [selectedProduct, setSelectedProduct] = useState(null);
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-10">
 
-      {/* ============================= */}
+     
       {/* NEW ARRIVALS */}
-      {/* ============================= */}
+     
 
       <h2 className="text-2xl font-semibold mb-6 text-gray-700">
         WHAT'S NEW?
@@ -91,9 +86,9 @@ export default function Shop({
 
 
 
-      {/* ============================= */}
+      
       {/* CATEGORY + TRENDING */}
-      {/* ============================= */}
+      
 
       <div className="grid grid-cols-4 gap-10 mb-16">
 
@@ -197,9 +192,9 @@ export default function Shop({
 
 
 
-      {/* ============================= */}
+      
       {/* FEATURED PRODUCTS */}
-      {/* ============================= */}
+      
 
       <h2 className="text-2xl font-semibold mb-6 text-gray-700">
         FEATURED PRODUCTS
@@ -269,9 +264,9 @@ export default function Shop({
 
 
 
-      {/* ============================= */}
+      
       {/* PRODUCT MODAL */}
-      {/* ============================= */}
+      
 
       {selectedProduct && (
         <ProductModal

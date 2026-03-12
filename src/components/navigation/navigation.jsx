@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 function Navigation() {
   const [scrolled, setScrolled] = useState(false);
@@ -64,6 +65,7 @@ function Navigation() {
 
       {/* Right Buttons */}
       <div className="flex items-center gap-3">
+        <Link to="/Shop">
         <button
           className={`px-4 py-2 rounded-lg font-medium transition ${
             scrolled
@@ -73,6 +75,8 @@ function Navigation() {
         >
           Shop
         </button>
+        </Link>
+        
 
         <button
           className={`px-4 py-2 rounded-lg font-medium transition ${

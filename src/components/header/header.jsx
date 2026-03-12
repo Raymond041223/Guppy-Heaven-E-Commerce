@@ -1,4 +1,5 @@
 import headerImage from "../../assets/images/HomeHeader.png";
+import { Link } from "react-router-dom";
 
 
 function Header() {
@@ -22,13 +23,15 @@ function Header() {
           <p className="text-xl mb-8">
             Your one-stop shop for vibrant and healthy guppies!
           </p>
-
+          <Link to="/Shop">
           <a
-            href="#store"
+            href="#"
             className="inline-block bg-blue-500 text-white py-3 px-6 rounded-xl hover:bg-orange-600 transition"
           >
             Shop Now
           </a>
+          </Link>
+          
         </div>
 
       </div>
